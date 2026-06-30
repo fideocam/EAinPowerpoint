@@ -62,7 +62,20 @@ All 13 ArchiMate relationship types with proper arrow heads:
 Minimal, standard ArchiMate 3 relationship connectors as defined in the specification.
 These are lightweight versions (1-1.2KB each) for reference or when simpler connectors are needed.
 
-### 4. PowerPoint Reference Exports (`emf_exact_from_powerpoint/`)
+### 4. Element Shapes for Keynote (`svg_shapes/`)
+Contains 17 SVG versions of core ArchiMate element shapes for Apple Keynote and universal use.
+These work in Keynote, PowerPoint, Google Slides, Figma, Sketch, web browsers, and more.
+
+Features:
+- **Small file sizes** (2-4KB each)
+- **Universal vector format** (SVG)
+- **Same thick borders** as EMF versions (3pt)
+- **Decorative icons** in top-right corner
+- **Connection point guides** (visual only, no embedded anchors)
+
+See [KEYNOTE_GUIDE.md](KEYNOTE_GUIDE.md) for detailed usage instructions.
+
+### 5. PowerPoint Reference Exports (`emf_exact_from_powerpoint/`)
 Contains 123 EMF files exported directly from the PowerPoint decks, organized by slide (S01-S10).
 These serve as reference implementations showing shapes in context.
 
