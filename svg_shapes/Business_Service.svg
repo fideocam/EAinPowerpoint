@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Business Service: Rounded rectangle with pill/capsule icon in top-right -->
+  <defs>
+    <style>
+      .shape-outline { fill: none; stroke: #000000; stroke-width: 3; }
+      .icon-outline { fill: none; stroke: #000000; stroke-width: 2; }
+      .text-style { font-family: Arial, sans-serif; font-size: 14px; text-anchor: middle; fill: #000000; }
+    </style>
+  </defs>
+  
+  <!-- Main rounded rectangle -->
+  <rect x="5" y="5" width="190" height="110" rx="15" ry="15" class="shape-outline"/>
+  
+  <!-- Pill/capsule icon in top-right -->
+  <rect x="155" y="15" width="30" height="12" rx="6" ry="6" class="icon-outline"/>
+  
+  <!-- Text label -->
+  <text x="100" y="70" class="text-style">&lt;Business Service&gt;</text>
+  
+  <!-- Connection points -->
+  <circle cx="100" cy="5" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="195" cy="60" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="100" cy="115" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="5" cy="60" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+</svg>

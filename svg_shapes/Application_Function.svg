@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Application Function: Rounded rectangle with bookmark/flag in top-right -->
+  <defs>
+    <style>
+      .shape-outline { fill: none; stroke: #000000; stroke-width: 3; }
+      .icon-fill { fill: #000000; stroke: #000000; stroke-width: 1; }
+      .text-style { font-family: Arial, sans-serif; font-size: 14px; text-anchor: middle; fill: #000000; }
+    </style>
+  </defs>
+  
+  <!-- Main rounded rectangle -->
+  <rect x="5" y="5" width="190" height="110" rx="15" ry="15" class="shape-outline"/>
+  
+  <!-- Bookmark/flag icon in top-right -->
+  <path d="M 165 12 L 185 12 L 185 35 L 175 28 L 165 35 Z" class="icon-fill"/>
+  
+  <!-- Text label -->
+  <text x="100" y="70" class="text-style">&lt;Application Function&gt;</text>
+  
+  <!-- Connection points -->
+  <circle cx="100" cy="5" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="195" cy="60" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="100" cy="115" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="5" cy="60" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+</svg>

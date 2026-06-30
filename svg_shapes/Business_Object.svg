@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Business Object: Rectangle with folded corner in top-right -->
+  <defs>
+    <style>
+      .shape-outline { fill: #FFFFFF; stroke: #000000; stroke-width: 3; }
+      .icon-outline { fill: none; stroke: #000000; stroke-width: 2; }
+      .text-style { font-family: Arial, sans-serif; font-size: 14px; text-anchor: middle; fill: #000000; }
+    </style>
+  </defs>
+  
+  <!-- Main rectangle with folded corner -->
+  <path d="M 5 5 L 175 5 L 175 20 L 195 20 L 195 115 L 5 115 Z" class="shape-outline"/>
+  
+  <!-- Folded corner triangle -->
+  <path d="M 175 5 L 195 20 L 175 20 Z" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+  
+  <!-- Text label -->
+  <text x="100" y="70" class="text-style">&lt;Business Object&gt;</text>
+  
+  <!-- Connection points -->
+  <circle cx="100" cy="5" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="195" cy="67" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="100" cy="115" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="5" cy="60" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+</svg>

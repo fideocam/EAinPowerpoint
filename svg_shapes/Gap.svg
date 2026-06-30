@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Gap: Rectangle with wavy bottom edge -->
+  <defs>
+    <style>
+      .shape-outline { fill: none; stroke: #000000; stroke-width: 3; }
+      .text-style { font-family: Arial, sans-serif; font-size: 14px; text-anchor: middle; fill: #000000; }
+    </style>
+  </defs>
+  
+  <!-- Rectangle with wavy bottom -->
+  <path d="M 5 5 L 195 5 L 195 105 Q 175 115, 155 105 T 115 105 T 75 105 T 35 105 T 5 105 Z" class="shape-outline"/>
+  
+  <!-- Text label -->
+  <text x="100" y="60" class="text-style">&lt;Gap&gt;</text>
+  
+  <!-- Connection points -->
+  <circle cx="100" cy="5" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="195" cy="55" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="100" cy="110" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="5" cy="55" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+</svg>
