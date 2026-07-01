@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Application Component: Rectangle with interface/plug icon in top-right -->
+  <defs>
+    <style>
+      .shape-outline { fill: none; stroke: #000000; stroke-width: 3; }
+      .icon-outline { fill: none; stroke: #000000; stroke-width: 2; }
+      .text-style { font-family: Arial, sans-serif; font-size: 14px; text-anchor: middle; fill: #000000; }
+    </style>
+  </defs>
+  
+  <!-- Main rectangle -->
+  <rect x="5" y="5" width="190" height="110" class="shape-outline"/>
+  
+  <!-- Interface/plug icon in top-right -->
+  <rect x="165" y="18" width="20" height="20" class="icon-outline"/>
+  <line x1="175" y1="18" x2="175" y2="12" class="icon-outline"/>
+  <line x1="171" y1="15" x2="171" y2="12" class="icon-outline"/>
+  <line x1="179" y1="15" x2="179" y2="12" class="icon-outline"/>
+  
+  <!-- Text label -->
+  <text x="100" y="70" class="text-style">&lt;Application Component&gt;</text>
+  
+  <!-- Connection points -->
+  <circle cx="100" cy="5" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="195" cy="60" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="100" cy="115" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="5" cy="60" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+</svg>

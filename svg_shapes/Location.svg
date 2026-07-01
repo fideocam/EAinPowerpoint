@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Location: Rectangle with location pin in top-right -->
+  <defs>
+    <style>
+      .shape-outline { fill: none; stroke: #000000; stroke-width: 3; }
+      .icon-outline { fill: none; stroke: #000000; stroke-width: 2; }
+      .text-style { font-family: Arial, sans-serif; font-size: 14px; text-anchor: middle; fill: #000000; }
+    </style>
+  </defs>
+  
+  <!-- Main rectangle -->
+  <rect x="5" y="5" width="190" height="110" class="shape-outline"/>
+  
+  <!-- Location pin icon in top-right -->
+  <path d="M 175 12 C 170 12 166 16 166 21 C 166 28 175 38 175 38 C 175 38 184 28 184 21 C 184 16 180 12 175 12 Z" class="icon-outline"/>
+  <circle cx="175" cy="21" r="3" fill="#000000"/>
+  
+  <!-- Text label -->
+  <text x="100" y="70" class="text-style">&lt;Location&gt;</text>
+  
+  <!-- Connection points -->
+  <circle cx="100" cy="5" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="195" cy="60" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="100" cy="115" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+  <circle cx="5" cy="60" r="2" fill="none" stroke="red" stroke-width="0.5" opacity="0.3"/>
+</svg>
